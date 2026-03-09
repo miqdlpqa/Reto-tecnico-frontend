@@ -7,6 +7,7 @@
  * 2. O cambiar directamente el valor por defecto
  */
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000/api';
+const API_BASE_URL = 'https://reto-tecnico-backend-production-5d79.up.railway.app/api'
+//const API_BASE_URL = 'http://localhost:8000/api';
 
 export default API_BASE_URL;
